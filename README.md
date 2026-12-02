@@ -1,4 +1,3 @@
-# exp_5_study_characteriztion_of_e_plane
 
 # Experiment 5 — Study and Characterization of E-Plane Tee
 
